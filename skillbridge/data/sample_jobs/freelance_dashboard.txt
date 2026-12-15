@@ -1,0 +1,2 @@
+Client brief: sales dashboard
+I run a small shop and need a web dashboard that shows daily sales as charts. The front end should be React. The back end should expose a REST API with Django REST Framework. Charts can use Chart.js. I would like it hosted on AWS. Please send a proposal with timeline.

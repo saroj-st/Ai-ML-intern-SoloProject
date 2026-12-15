@@ -1,0 +1,2 @@
+Machine Learning Intern
+Required: Python, scikit-learn, pandas. Nice to have: PyTorch, SQL. You will clean datasets, train baseline models and present results to the team.

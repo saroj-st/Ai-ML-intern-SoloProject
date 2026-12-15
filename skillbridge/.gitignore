@@ -1,0 +1,5 @@
+.env
+.chroma/
+outputs/*.json
+__pycache__/
+.pytest_cache/

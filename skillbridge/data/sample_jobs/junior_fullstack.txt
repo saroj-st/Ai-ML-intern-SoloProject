@@ -1,0 +1,2 @@
+Junior Full-Stack Developer (Kathmandu / remote)
+We are a small product team. You will build features with React on the front end and Django on the back end, storing data in PostgreSQL. You must use Git daily and be comfortable in code reviews. Docker experience is a nice-to-have. You write clear commit messages and ask good questions.

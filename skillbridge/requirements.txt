@@ -1,0 +1,6 @@
+gradio>=5.0,<6
+openai>=1.40
+chromadb>=0.5
+python-dotenv>=1.0
+pypdf>=4.0
+pytest>=8.0
